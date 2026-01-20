@@ -185,7 +185,9 @@ If you use this framework in your research, please cite:
   title={Minimal Functional Subsets in Transformer Architectures: A Compression Framework for Preserving Emergent Reasoning},
   author={Digney Yemofio},
   year={2026},
-  journal={arXiv preprint}
+  journal={AIRR},
+  ID={2970078},
+  Status={Under review}
 }
 ```
 
@@ -200,7 +202,7 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 ## Contact
 
 Digney Yemofio - Research on transformer compression and reasoning preservation
-
+digneyodoi@icloud.com
 ---
 
 *This framework represents a significant advancement in understanding which components of transformer architectures are truly essential for reasoning capabilities, enabling more efficient and interpretable AI systems.*
