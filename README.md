@@ -203,6 +203,7 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 Digney Yemofio - Research on transformer compression and reasoning preservation
 digneyodoi@icloud.com
+
 ---
 
 *This framework represents a significant advancement in understanding which components of transformer architectures are truly essential for reasoning capabilities, enabling more efficient and interpretable AI systems.*
